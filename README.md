@@ -2,7 +2,7 @@
 
 Projet d'analyse exploratoire de données, Master 1 Informatique.
 
-Groupe 6 : Abdellah Es Souaidi, Chemseddine A Guerinik, Abdelbasset Dehmani, Mohamed El Mehdi Marhfour et Ourred Islem Charaf Eddine.
+Groupe 6 : Ourred Islem Charaf Eddine, Abdellah Es Souaidi, Chemseddine A Guerinik, Abdelbasset Dehmani et Mohamed El Mehdi Marhfour.
 
 Ce projet cherche des profils de jeu chez les joueurs de football à partir des statistiques du jeu FIFA 21. Il trouve des joueurs atypiques et des joueurs proches d'un joueur connu mais moins chers. Un dashboard permet de tout explorer.
 

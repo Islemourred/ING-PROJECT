@@ -26,7 +26,7 @@ X = normaliser(joueurs, attributs)
 colonnes_vues = ["short_name", "club_name", "league_name", "age", "poste", "profil", "overall", "valeur_millions"]
 
 st.title("Profilage des joueurs de football")
-st.caption("Données FIFA 21. Groupe 6 : Abdellah Es Souaidi, Chemseddine A Guerinik, Abdelbasset Dehmani, Mohamed El Mehdi Marhfour, Ourred Islem Charaf Eddine")
+st.caption("Données FIFA 21. Groupe 6 : Ourred Islem Charaf Eddine, Abdellah Es Souaidi, Chemseddine A Guerinik, Abdelbasset Dehmani, Mohamed El Mehdi Marhfour")
 
 st.sidebar.header("Filtres")
 liste_postes = sorted(joueurs["poste"].unique())

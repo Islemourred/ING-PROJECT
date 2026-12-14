@@ -65,9 +65,18 @@ with onglet2:
     st.subheader("Les 10 joueurs les plus proches")
     st.dataframe(voisins[colonnes_vues + ["distance"]], hide_index=True)
 
-    carte = pd.concat([joueurs.loc[[choisi]].assign(type="Joueur choisi"), voisins.assign(type="Voisin")])
-    fig = px.scatter(carte, x="pc1", y="pc2", color="type", hover_name="short_name", text="short_name", height=500)
-    fig.update_traces(textposition="top center")
+    st.subheader("Les voisins sur la projection ACP")
+    st.write("Le nuage gris montre tous les joueurs filtrés. Les voisins sont en vert et le joueur choisi est l'étoile rouge. "
+             "Les distances sont calculées sur les 33 attributs, donc certains voisins peuvent paraître un peu plus loin sur ce plan à deux axes.")
+    choisi_seul = joueurs.loc[[choisi]]
+    fig = px.scatter(filtre, x="pc1", y="pc2", hover_name="short_name", hover_data=["club_name", "poste", "overall", "valeur_millions"],
+                     opacity=0.35, color_discrete_sequence=["lightgrey"], height=650,
+                     labels={"pc1": "Axe 1 de l'ACP", "pc2": "Axe 2 de l'ACP"})
+    fig.data[0].update(name="Joueurs filtrés", showlegend=True)
+    fig.add_scatter(x=voisins["pc1"], y=voisins["pc2"], mode="markers", hovertext=voisins["short_name"], hoverinfo="text",
+                    marker=dict(size=12, color="#1F8A5B", line=dict(width=1, color="white")), name="Voisins")
+    fig.add_scatter(x=choisi_seul["pc1"], y=choisi_seul["pc2"], mode="markers+text", text=choisi_seul["short_name"], textposition="top center",
+                    marker=dict(size=20, color="#C0563F", symbol="star", line=dict(width=1, color="white")), name="Joueur choisi")
     st.plotly_chart(fig, width="stretch")
 
 with onglet3:

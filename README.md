@@ -40,9 +40,9 @@ Le dashboard s'ouvre dans le navigateur à l'adresse http://localhost:8501.
 
 ## Contenu du dossier
 
-`analyse.ipynb` contient tout le travail : nettoyage, ACP, analyse discriminante, clustering et biais.
+`analyse.ipynb` contient tout le travail : nettoyage, ACP, analyse discriminante, comparaison de la séparation des postes entre ACP et analyse discriminante, clustering, joueurs atypiques et leurs axes, profils par tranche de valeur et d'âge, et biais.
 
-`app.py` est le dashboard. On peut filtrer par poste, championnat, âge et budget, voir la projection des joueurs, chercher les joueurs les plus proches d'un joueur, et comparer les profils avec les postes.
+`app.py` est le dashboard. On peut filtrer par poste, championnat, âge et budget, voir la projection des joueurs, chercher les joueurs les plus proches d'un joueur (avec une carte qui place ces voisins sur le nuage de tous les joueurs filtrés), et comparer les profils avec les postes.
 
 `figures` contient les graphiques utilisés dans le rapport et la présentation.
 

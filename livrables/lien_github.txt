@@ -1,0 +1,8 @@
+Projet : Profilage et typologie de joueurs de football (Sujet 2)
+Groupe 6 : Ourred Islem Charaf Eddine, Abdellah Es Souaidi, Chemseddine A Guerinik, Abdelbasset Dehmani, Mohamed El Mehdi Marhfour
+
+Dépôt Git (code source, notebook, dashboard et README) :
+https://github.com/Islemourred/ING-PROJECT
+
+Pour lancer le dashboard : pip install -r requirements.txt puis streamlit run app.py
+Le README du dépôt explique toutes les étapes d'installation et d'exécution.
